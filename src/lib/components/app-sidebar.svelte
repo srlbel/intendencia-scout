@@ -92,7 +92,7 @@
 				</div>
 			</Sidebar.MenuItem>
 			<Sidebar.MenuItem>
-				<Sidebar.MenuButton onclick={signOut} disabled={signingOut}>
+				<Sidebar.MenuButton onclick={signOut}>
 					<LogOut />
 					<span>{signingOut ? 'Cerrando sesión…' : 'Cerrar sesión'}</span>
 				</Sidebar.MenuButton>
